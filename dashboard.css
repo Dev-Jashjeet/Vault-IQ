@@ -148,6 +148,13 @@ body {
 }
 
 /* Main */
+.ai-logo {
+  /* height: 30px; */
+  position: absolute;
+  color: white;
+  padding: 2px;
+}
+
 .main-content {
   flex: 1;
   padding: 28px;
